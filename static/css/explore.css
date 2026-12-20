@@ -1,0 +1,300 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", serif;
+    background: #f7f8f4;
+    color: #24352b;
+}
+
+
+/* HERO */
+
+.explore-hero {
+    min-height: 420px;
+    background: linear-gradient(
+        rgba(15, 40, 25, 0.65),
+        rgba(15, 40, 25, 0.65)
+    ),
+    url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1600&q=80");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 100px 20px 60px;
+}
+
+.hero-content {
+    text-align: center;
+    max-width: 850px;
+    color: white;
+}
+
+.hero-tag {
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.hero-content h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+
+/* SEARCH */
+
+.search-box {
+    display: flex;
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 17px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+.search-box button {
+    border: none;
+    padding: 17px 25px;
+    background: #254d36;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.search-box button:hover {
+    background: #183a27;
+}
+
+
+/* POPULAR */
+
+.popular-section {
+    padding: 45px 8%;
+    text-align: center;
+}
+
+.popular-section h2 {
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+.popular-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.place-btn {
+    padding: 10px 20px;
+    border: 1px solid #254d36;
+    border-radius: 25px;
+    background: white;
+    color: #254d36;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.place-btn:hover {
+    background: #254d36;
+    color: white;
+}
+
+
+/* RESULTS */
+
+.results-section {
+    padding: 30px 8% 80px;
+}
+
+.results-heading {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.results-heading h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.results-heading p {
+    color: #657268;
+    font-size: 17px;
+}
+
+
+.place-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+
+/* CARD */
+
+.place-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.place-card:hover {
+    transform: translateY(-5px);
+}
+
+.place-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    background: #e2e8e3;
+    display: block;
+}
+
+.place-card-content {
+    padding: 20px;
+}
+
+.place-card-content h3 {
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.place-card-content p {
+    color: #66736a;
+    line-height: 1.5;
+    font-size: 16px;
+}
+
+.photo-source {
+    font-size: 12px;
+    color: #777;
+    margin-top: 12px;
+    word-break: break-word;
+}
+
+.photo-source a {
+    color: #254d36;
+}
+
+.message {
+    text-align: center;
+    padding: 30px;
+    font-size: 18px;
+}
+
+
+/* FOOTER */
+
+.explore-footer {
+    background: #193b29;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.explore-footer h2 {
+    margin-bottom: 15px;
+}
+
+.explore-footer p {
+    margin-top: 10px;
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .place-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .explore-hero {
+        min-height: 350px;
+        padding: 100px 15px 40px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .search-box input {
+        padding: 13px;
+        font-size: 14px;
+    }
+
+    .search-box button {
+        padding: 13px 15px;
+    }
+
+    .popular-section {
+        padding: 35px 15px;
+    }
+
+    .popular-section h2 {
+        font-size: 26px;
+    }
+
+    .place-btn {
+        font-size: 14px;
+        padding: 9px 15px;
+    }
+
+    .results-section {
+        padding: 25px 15px 50px;
+    }
+
+    .results-heading h2 {
+        font-size: 27px;
+    }
+
+    .place-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .place-card img {
+        height: 230px;
+    }
+
+}

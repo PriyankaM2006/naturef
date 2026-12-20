@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NatureLens | Gallery</title>
+
+    <link rel="stylesheet" href="../static/css/index.css">
+    <link rel="stylesheet" href="../static/css/gallery.css">
+</head>
+<body>
+
+    <div id="navbar"></div>
+
+    <section class="gallery-section">
+
+        <div class="gallery-header">
+            <span class="gallery-tag">NATURE COLLECTION</span>
+            <h1>Nature <span>Gallery</span></h1>
+            <p>Discover beautiful landscapes, waterfalls, mountains and wildlife.</p>
+        </div>
+
+        <div class="gallery-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="mountains">Mountains</button>
+            <button class="filter-btn" data-filter="waterfalls">Waterfalls</button>
+            <button class="filter-btn" data-filter="forests">Forests</button>
+            <button class="filter-btn" data-filter="beaches">Beaches</button>
+            <button class="filter-btn" data-filter="wildlife">Wildlife</button>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+
+            <div class="gallery-card" data-category="mountains">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85" alt="Mountain landscape">
+                <div class="gallery-caption">
+                    <h3>Mountain Peaks</h3>
+                    <p>Mountains</p>
+                </div>
+            </div>
+
+           
+
+            <div class="gallery-card" data-category="forests">
+                <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=900&q=85" alt="Green forest">
+                <div class="gallery-caption">
+                    <h3>Green Forest</h3>
+                    <p>Forests</p>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-category="beaches">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85" alt="Beach">
+                <div class="gallery-caption">
+                    <h3>Ocean View</h3>
+                    <p>Beaches</p>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-category="wildlife">
+                <img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=900&q=85" alt="Wild animal">
+                <div class="gallery-caption">
+                    <h3>Wild Nature</h3>
+                    <p>Wildlife</p>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-category="mountains">
+                <img src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=900&q=85" alt="Snow mountains">
+                <div class="gallery-caption">
+                    <h3>Snow Mountains</h3>
+                    <p>Mountains</p>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-category="waterfalls">
+                <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=900&q=85" alt="Nature waterfall">
+                <div class="gallery-caption">
+                    <h3>Water Flow</h3>
+                    <p>Waterfalls</p>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-category="forests">
+                <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=900&q=85" alt="Forest trees">
+                <div class="gallery-caption">
+                    <h3>Forest Path</h3>
+                    <p>Forests</p>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-category="beaches">
+                <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=85" alt="Beautiful beach">
+                <div class="gallery-caption">
+                    <h3>Golden Beach</h3>
+                    <p>Beaches</p>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-category="wildlife">
+                <img src="https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=900&q=85" alt="Wildlife">
+                <div class="gallery-caption">
+                    <h3>Wildlife Moment</h3>
+                    <p>Wildlife</p>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-category="mountains">
+                <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=85" alt="Mountain scenery">
+                <div class="gallery-caption">
+                    <h3>Mountain Lake</h3>
+                    <p>Mountains</p>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-category="forests">
+                <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=900&q=85" alt="Forest nature">
+                <div class="gallery-caption">
+                    <h3>Nature Trail</h3>
+                    <p>Forests</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <div class="gallery-lightbox" id="gallery-lightbox">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
+        <button class="lightbox-prev" id="lightbox-prev" aria-label="Previous image">&#10094;</button>
+        <img src="" alt="Full size gallery image" id="lightbox-image">
+        <button class="lightbox-next" id="lightbox-next" aria-label="Next image">&#10095;</button>
+    </div>
+
+    <div id="footer"></div>
+
+    <script src="../static/js/script.js"></script>
+    <script src="../static/js/gallery.js"></script>
+
+</body>
+</html>

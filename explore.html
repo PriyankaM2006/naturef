@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Places | NatureLens</title>
+
+    <link rel="stylesheet" href="../static/css/index.css">
+    <link rel="stylesheet" href="../static/css/explore.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+   <div id="navbar"></div>
+
+    <!-- HERO -->
+    <section class="explore-hero">
+
+        <div class="hero-content">
+
+            <p class="hero-tag">DISCOVER THE WORLD</p>
+
+            <h1>Explore Beautiful Places</h1>
+
+            <p>
+                Discover famous places, hidden destinations,
+                mountains, beaches, temples and nature.
+            </p>
+
+            <div class="search-box">
+
+                <input type="text"
+                       id="place-search"
+                       placeholder="Search KKDI, Madurai, Ooty, Chennai..."
+                       autocomplete="off">
+
+                <button id="search-btn">Search</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- POPULAR PLACES -->
+    <section class="popular-section">
+
+        <h2>Popular Destinations</h2>
+
+        <div class="popular-buttons">
+
+            <button class="place-btn" data-place="Karaikudi">KKDI</button>
+            <button class="place-btn" data-place="Madurai">Madurai</button>
+            <button class="place-btn" data-place="Trichy">Trichy</button>
+            <button class="place-btn" data-place="Coimbatore">Covai</button>
+            <button class="place-btn" data-place="Chennai">Chennai</button>
+            <button class="place-btn" data-place="Pondicherry">Pondy</button>
+            <button class="place-btn" data-place="Ooty">Ooty</button>
+            <button class="place-btn" data-place="Kodaikanal">Kodaikanal</button>
+            <button class="place-btn" data-place="Munnar">Munnar</button>
+            <button class="place-btn" data-place="Thanjavur">Thanjavur</button>
+            <button class="place-btn" data-place="Rameswaram">Rameswaram</button>
+            <button class="place-btn" data-place="Kanyakumari">Kanyakumari</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- RESULTS -->
+    <section class="results-section">
+
+        <div class="results-heading">
+
+            <h2 id="result-title">Explore Destinations</h2>
+
+            <p id="result-description">
+                Search for a place to discover its famous attractions.
+            </p>
+
+        </div>
+
+        <div id="place-results" class="place-grid"></div>
+
+        <p id="loading-message" class="message" hidden>
+            Searching for original photos...
+        </p>
+
+        <p id="no-results" class="message" hidden>
+            Place not found. Try another city or destination.
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+  <div id="footer"></div>
+
+
+    <script src="../static/js/script.js"></script>
+    <script src="../static/js/explore.js"></script>
+
+</body>
+</html>
